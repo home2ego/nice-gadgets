@@ -17,7 +17,7 @@ Achieved 100/100 on both mobile and desktop. See [Technical Notes](#technical-no
 
 React, TypeScript, SCSS, Redux Toolkit, React Router, i18next, Vite, Biome, Stylelint.
 
-## Key Features
+## Features
 
 - Multi-language support using i18next, with browser language detection, dynamic pluralization, and locale-aware currency formatting.
 - Persistent cart and favorites managed with Redux Toolkit and `localStorage`.
