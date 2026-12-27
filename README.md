@@ -4,7 +4,7 @@ A **React** and **TypeScript** e-commerce web app for Apple devices, built with 
 
 ## [Live Demo](https://nice-gadgets.pages.dev/)
 
-## ⭐ PageSpeed Insights Scores
+## PageSpeed Insights Scores
 
 Achieved 100/100 on both mobile and desktop. See **Technical Challenges & Solutions** for details.
 
@@ -13,7 +13,7 @@ Achieved 100/100 on both mobile and desktop. See **Technical Challenges & Soluti
     <img src="/docs/nice-gadgets-speed-d.png" width="400" alt="100/100 Performance on desktop" />
 </div>
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 ### Core
 - `React` — UI framework
@@ -27,19 +27,19 @@ Achieved 100/100 on both mobile and desktop. See **Technical Challenges & Soluti
 - `Vite` — Build tool
 - `Biome`, `Stylelint` — Linting
 
-## 💡 Key Features
+## Key Features
 - **Internationalization**: Multi-language support with **i18next**, including browser language detection, dynamic pluralization, and locale-aware currency formatting.
 - **Global Cart & Favorites**: Global state management with **Redux Toolkit** and `localStorage`.
 - **Vanilla Carousels**: Two custom carousels built **without external libraries**.
 -  **URL-Synchronized Sorting**: Custom select controls (Cheapest, Newest, Alphabetically) and pagination synchronized via URL query parameters.
 - **Adaptive UI**: Fully responsive UI across mobile, tablet, and desktop.
 
-## ♿ Accessibility (A11y)
+## Accessibility (A11y)
 - **Screen Readers**: Semantic HTML with ARIA labels and live regions where necessary for dynamic updates.
 - **Keyboard & Focus**: Full keyboard navigation with skip links, arrow-key support for widgets, `Esc` handling for overlays, focus trapping for active overlays, and visible focus indicators.
 - **Reduced Motion**: Support for the `prefers-reduced-motion` media query.
 
-## 📝 Technical Challenges & Solutions
+## Technical Challenges & Solutions
 
 ### **Performance**
 
@@ -84,7 +84,7 @@ For the second carousel, my goal was to combine native scroll behavior with accu
 I used the `IntersectionObserver` API with a `Set` to track visible products for better performance and simpler management. This way I could preserve native scrolling, disable control buttons when the first/last list product is fully visible, and land focus on the first/last visible product during navigation instead of jumping to the first/last product in the list.
 </details>
 
-## 🚦 How to Run
+## How to Run
 
 ```bash
 # Clone the repository
