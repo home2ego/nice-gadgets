@@ -79,7 +79,7 @@ I used the `IntersectionObserver` API with a `Set` to track visible products for
 ## Run Locally
 
 ```bash
-git clone [https://github.com/home2ego/nice-gadgets.git](https://github.com/home2ego/nice-gadgets.git)
+git clone https://github.com/home2ego/nice-gadgets.git
 cd nice-gadgets
 npm install
 npm run dev
