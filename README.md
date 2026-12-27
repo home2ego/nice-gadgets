@@ -1,47 +1,39 @@
 # Nice Gadgets
 
-A **React** and **TypeScript** e-commerce web app for Apple devices, built with a focus on performance, accessibility and UX.
+An e-commerce web app for Apple devices built with React and TypeScript.
 
 ## [Live Demo](https://nice-gadgets.pages.dev/)
 
-## PageSpeed Insights Scores
+## PageSpeed Insights
 
-Achieved 100/100 on both mobile and desktop. See **Technical Challenges & Solutions** for details.
+Achieved 100/100 on both mobile and desktop. See [Technical Notes](#technical-notes) for details.
 
 <div align="center">
     <img src="/docs/nice-gadgets-speed-m.png" width="400" alt="100/100 Performance on mobile" />
     <img src="/docs/nice-gadgets-speed-d.png" width="400" alt="100/100 Performance on desktop" />
 </div>
 
-## Technical Stack
+## Tech Stack
 
-### Core
-- `React` — UI framework
-- `TypeScript` — Type safety
-- `SCSS` — Modular styles
-- `Redux.js` (Toolkit) — Global state management
-- `i18next` — Internationalization
-
-### UI/UX & Development
-- `React Router` — Client-side routing + query params support
-- `Vite` — Build tool
-- `Biome`, `Stylelint` — Linting
+React, TypeScript, SCSS, Redux Toolkit, React Router, i18next, Vite, Biome, Stylelint.
 
 ## Key Features
-- **Internationalization**: Multi-language support with **i18next**, including browser language detection, dynamic pluralization, and locale-aware currency formatting.
-- **Global Cart & Favorites**: Global state management with **Redux Toolkit** and `localStorage`.
-- **Vanilla Carousels**: Two custom carousels built **without external libraries**.
--  **URL-Synchronized Sorting**: Custom select controls (Cheapest, Newest, Alphabetically) and pagination synchronized via URL query parameters.
-- **Adaptive UI**: Fully responsive UI across mobile, tablet, and desktop.
 
-## Accessibility (A11y)
-- **Screen Readers**: Semantic HTML with ARIA labels and live regions where necessary for dynamic updates.
-- **Keyboard & Focus**: Full keyboard navigation with skip links, arrow-key support for widgets, `Esc` handling for overlays, focus trapping for active overlays, and visible focus indicators.
-- **Reduced Motion**: Support for the `prefers-reduced-motion` media query.
+- Multi-language support using i18next, with browser language detection, dynamic pluralization, and locale-aware currency formatting.
+- Persistent cart and favorites managed with Redux Toolkit and `localStorage`.
+- Two custom carousels built without external libraries.
+- Custom sorting (Cheapest, Newest, Alphabetically) and pagination synced to URL query parameters.
+- Responsive UI for mobile, tablet, and desktop.
 
-## Technical Challenges & Solutions
+## Accessibility
 
-### **Performance**
+- Semantic HTML with ARIA labels and live regions so screen readers announce dynamic updates.
+- Full keyboard navigation: skip links, arrow-key support for widgets, `Esc` to close overlays, focus trapping inside active overlays, and visible focus outlines.
+- Respects the `prefers-reduced-motion` system setting for users who disable animations.
+
+## Technical Notes
+
+### Performance
 
 <details>
 <summary>Details about performance</summary>
@@ -84,17 +76,10 @@ For the second carousel, my goal was to combine native scroll behavior with accu
 I used the `IntersectionObserver` API with a `Set` to track visible products for better performance and simpler management. This way I could preserve native scrolling, disable control buttons when the first/last list product is fully visible, and land focus on the first/last visible product during navigation instead of jumping to the first/last product in the list.
 </details>
 
-## How to Run
+## Run Locally
 
 ```bash
-# Clone the repository
-git clone https://github.com/home2ego/nice-gadgets.git
-
-# Navigate to directory
+git clone [https://github.com/home2ego/nice-gadgets.git](https://github.com/home2ego/nice-gadgets.git)
 cd nice-gadgets
-
-# Install dependencies
 npm install
-
-# Run development server
 npm run dev
